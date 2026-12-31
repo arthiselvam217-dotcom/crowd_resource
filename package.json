@@ -1,0 +1,22 @@
+{
+  "name": "crowd-resource-allocator",
+  "version": "2.0.0",
+  "description": "Full-Stack Crowd-Sourced Resource Allocation Tool with Explainable Ranking Algorithm (FastAPI + React)",
+  "scripts": {
+    "start": "cd backend && venv\\Scripts\\python.exe -m uvicorn app.main:app --host 0.0.0.0 --port 5000",
+    "build": "npm run build --prefix frontend",
+    "test": "cd backend && venv\\Scripts\\python.exe -m pytest -v",
+    "seed": "cd backend && venv\\Scripts\\python.exe -m app.seed",
+    "dev:backend": "cd backend && venv\\Scripts\\python.exe -m uvicorn app.main:app --host 0.0.0.0 --port 5000 --reload",
+    "dev:frontend": "npm run dev --prefix frontend"
+  },
+  "keywords": [
+    "resource-allocation",
+    "explainable-ai",
+    "crowd-sourcing",
+    "transparent-ranking",
+    "fastapi",
+    "react"
+  ],
+  "license": "MIT"
+}
